@@ -13,17 +13,17 @@ tags:
 
 Vuoden 2027 ajan Oskari-verkostoon tulee sääntömuutos, joka mahdollistaa organisaatioiden liittymisen mukaan Oskarin ohjausryhmän toimintaan tekemällä talkootöitä.
 
-**Tammikuusta 2027 alkaen organisaatiot voivat päästä Oskarin ohjausryhmään (JDF eli Joint-development forum) ilmaiseksi tekemällä muutaman talkootyön Oskarin hyväksi.**
+**Tammikuusta 2027 alkaen organisaatiot voivat päästä Oskarin ohjausryhmään (JDF eli Joint-development forum) ilman jäsenmaksua tekemällä muutaman talkootyön Oskarin hyväksi.**
 
-Ohjausryhmään osallistuvat organisaatiot voivat olla Oskaria käyttäviä tai Oskarista kiinnostuneita tahoja: esimerkiksi firmoja, julkisen puolen organisaatioita, konsultteja, tai oppilaitoksia, joilla on nettiselainkäyttöisiin karttoihin liittyviä tarpeita tai kursseja.
+Muutoksen tavoitteena on kannustaa ohjausryhmään mukaan laajemmin Oskaria käyttäviä tai Oskarista kiinnostuneita tahoja sekä pienempiä organisaatioita. Näitä voivat olla esimerkiksi firmat, julkisen puolen organisaatiot, konsultit tai oppilaitokset, joilla on nettiselainkäyttöisiin karttoihin liittyviä tarpeita tai kursseja.
 
-Jäseneksi liittymällä organisaatio voi omalta osaltaan olla mukana varmistamassa Oskarin jatkuvuutta ja kehitystä. Ohjausryhmään liittymällä saa mm. MML:ltä teknistä apua Oskarin kanssa, tukea omaan Oskari-kehitystyöhön ja mahdollisuuden tehdä yhteiskehittämistä muiden organisaatioiden kanssa. Ohjausryhmä kokoontuu noin kerran kuukaudessa Teamsissa ja käy läpi Oskari-sovelluksen ja verkoston jäsenten ajankohtaisia asioita ja tulevia muutoksia. 
+Jäseneksi liittymällä organisaatio voi omalta osaltaan olla mukana varmistamassa Oskarin jatkuvuutta ja kehitystä. Ohjausryhmään liittymällä saa mm. MML:ltä teknistä apua Oskarin kanssa, tukea omaan Oskari-kehitystyöhön ja mahdollisuuden tehdä yhteiskehittämistä muiden organisaatioiden kanssa. Ohjausryhmä kokoontuu noin kerran kuukaudessa Teamsissa. Kokouksissa käsitellään Oskari-sovelluksen ja verkoston jäsenten ajankohtaisia asioita ja tulevia muutoksia. 
 
-Aiemmin ohjausryhmän jäsenyys on ollut maksullista kaikille paitsi yhteisöjäsenille, joita valittiin 1-2 vuosittaisessa Oskarin verkostopäivässä. Vuonna 2027 yhteisöjäseniä ei valita. 
+Aiemmin ohjausryhmän jäsenyys on ollut maksullista kaikille paitsi yhteisöjäsenille, joita valittiin 1-2 vuosittaisessa Oskarin verkostopäivässä. Vuonna 2027 yhteisöjäseniä ovat talkootöillä ohjausryhmän osallistumismaksun kattavat organisaatiot.
 
 ## Jäseneksi liittyminen
 
-Voitte valita Oskari-verkostoa tai Oskaria hyödyttäviä talkootöitä. Alla on listattu erilaisia vaihtoehtoja, joista voi valita kolme tai keksiä oman. Työn voi tehdä joko itse tai yhdessä muiden organisaatioiden kanssa:
+Tulevat jäsenet voivat valita Oskari-verkostoa tai Oskaria hyödyttäviä talkootöitä. Alla on listattu erilaisia vaihtoehtoja, joista voi valita kolme tai keksiä oman. Työn voi tehdä joko itse tai yhdessä muiden organisaatioiden kanssa:
 
 a) Työt Oskarin näkyvyyden lisäämiseksi
 * Yksi blogiteksti Oskari.orgiin
@@ -41,7 +41,7 @@ c) Työtä Oskari-ohjelmistolle
 
 ## Hakemus matkaan!
 
-Jos haluat mukaan Oskarin ohjausryhmään, lähetä sähköpostilla vapaamuotoinen hakemus. Ohjausryhmä hyväksyy kokouksessaan hakemukset noin kerran kuussa. 
+Jos haluat mukaan Oskarin ohjausryhmään, lähetä sähköpostilla vapaamuotoinen hakemus. Ohjausryhmä hyväksyy kokouksessaan hakemukset 6-10 kertaa vuodessa - hakemuksen lähettämisen jälkeen saat saat tiedon käsittelyajankohdasta. 
 
 Kertokaa viestissä seuraavat asiat:
 1) Miksi Oskari-verkosto kiinnostaa? 
@@ -55,9 +55,9 @@ Voitte myös suoraan jutella hänen kanssaan 30 min kokouksessa, jonka voit vara
 
 ## In English
 
-In 2027, the JDF rules will change so that **organizations can join the JDF for free. Instead of paying an annual fee, these organizations will be expected to contribute to Oskari through voluntary work.** The possibility to join in by paying the annual fee will remain, too.
+In 2027, the JDF rules will change so that **organizations can join the JDF without paying the annual fee. These organizations will be expected to contribute to Oskari through voluntary work.** The possibility to join in by paying the annual fee will remain, too.
 
-JDF members can include organizations that already use Oskari, as well as those interested in it. These may be companies, public-sector organizations, consultants, or educational institutions that offer courses involving web map applications.
+The aim of the change is to encourage a broader range of organizations who use are interested in Oskari, as well as smaller organizations, to join the JDF. These may be companies, public-sector organizations, consultants, or educational institutions that offer courses involving web map applications.
 
 By joining the JDF, an organization can support the continuity and development of the software. JDF members can receive support from NLS FI, guidance on software development, and opportunities for joint development with other organizations. The JDF meets monthly on Teams to discuss the latest news and upcoming changes to the software and the JDF.
 
@@ -83,7 +83,7 @@ c) Work on the software core
 
 ## Send your application
 
-If your organization would like to join the Joint Development Group, please send us an informal application by email. The JDF reviews and approves applications at its meetings, which take place approximately once a month.
+If your organization would like to join the Joint Development Group, please send us an informal application by email. The JDF reviews and approves applications at its meetings, which take place 6-10 times a year. After submitting the application, we'll inform you when it will be processed.
 
 Please include the following information in your message:
 1) Why are you interested in the JDF?
