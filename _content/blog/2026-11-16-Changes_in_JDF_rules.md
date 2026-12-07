@@ -1,6 +1,6 @@
 ---
 title: 'Changes in JDF rules for 2027'
-excerpt: "Does your organization have fewer than 100 people? Would you like to join the Joint Development Group?"
+excerpt: "Would you like to join the Joint Development Group?"
 date: 2026-11-16 9:00:00 +0200
 image: /resources/2026/JDF_change.png
 tags:
@@ -15,7 +15,7 @@ Vuoden 2027 ajan Oskari-verkostoon tulee sääntömuutos, joka mahdollistaa orga
 
 **Tammikuusta 2027 alkaen organisaatiot voivat päästä Oskarin ohjausryhmään (JDF eli Joint-development forum) ilmaiseksi tekemällä muutaman talkootyön Oskarin hyväksi.**
 
-Ohjausryhmään osallistuvat organisaatiot voivat olla Oskaria käyttäviä tai Oskarista kiinnostuneita tahoja: firmoja, julkisen puolen organisaatioita, konsultteja, tai oppilaitoksia, joilla on nettiselainkäyttöisiin karttoihin liittyviä tarpeita tai kursseja.
+Ohjausryhmään osallistuvat organisaatiot voivat olla Oskaria käyttäviä tai Oskarista kiinnostuneita tahoja: esimerkiksi firmoja, julkisen puolen organisaatioita, konsultteja, tai oppilaitoksia, joilla on nettiselainkäyttöisiin karttoihin liittyviä tarpeita tai kursseja.
 
 Jäseneksi liittymällä organisaatio voi omalta osaltaan olla mukana varmistamassa Oskarin jatkuvuutta ja kehitystä. Ohjausryhmään liittymällä saa mm. MML:ltä teknistä apua Oskarin kanssa, tukea omaan Oskari-kehitystyöhön ja mahdollisuuden tehdä yhteiskehittämistä muiden organisaatioiden kanssa. Ohjausryhmä kokoontuu noin kerran kuukaudessa Teamsissa ja käy läpi Oskari-sovelluksen ja verkoston jäsenten ajankohtaisia asioita ja tulevia muutoksia. 
 
