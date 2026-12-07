@@ -60,7 +60,7 @@ export default function OskariRoadmapPage() {
         <Text>
           <ul style={{listStyleType: 'disc'}}>
             <li>Drop myplaces and userlayers (replaced with myfeatures)</li>
-            <li>Drop 3D-functionalities (Works currently, but haven't really been developed nor maintained and would require a new maintainer for the functionality)</li>
+            <li>Drop 3D-functionalities (Works currently, but have not really been developed nor maintained and would require a new maintainer for the functionality)</li>
           </ul>
         </Text>
         
