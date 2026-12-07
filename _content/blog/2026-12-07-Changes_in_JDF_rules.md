@@ -1,7 +1,7 @@
 ---
 title: 'Changes in JDF rules for 2027'
 excerpt: "Would you like to join the Joint Development Group?"
-date: 2026-11-16 9:00:00 +0200
+date: 2026-12-07 9:00:00 +0200
 image: /resources/2026/JDF_change.png
 tags:
   - JDF, news
