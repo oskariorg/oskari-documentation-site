@@ -61,7 +61,7 @@ By joining the JDF, an organization can support the continuity and development o
 
 You can choose to contribute your time to the Oskari community. The voluntarily work can consist of three of the following:
 
-a) Work to increase the software’s visibility
+a) Work to increase the Oskari’s visibility
 * Writing a blog post for Oskari.org
 * Posting about Oskari on your organization’s social media account
 * Giving a presentation at a JDF meeting or another event
@@ -70,7 +70,7 @@ a) Work to increase the software’s visibility
 b) Work for the JDF
 * Chairing one or two JDF meetings
 
-c) Work on the software core
+c) Work on the Oskari core
 * Contributing to the documentation
 * Submitting new code or improvements to the Oskari core or bundles (a pull request)
 * Reporting a bug (an issue)
