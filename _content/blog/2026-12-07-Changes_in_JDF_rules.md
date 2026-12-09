@@ -59,7 +59,7 @@ By joining the JDF, an organization can support the continuity and development o
 
 ## Applying to the JDF
 
-You can choose to do voluntarily work that benefits either Oskari or the Oskari community. The voluntarily work can consist of three of the following:
+You can choose to contribute your time to the Oskari community. The voluntarily work can consist of three of the following:
 
 a) Work to increase the software’s visibility
 * Writing a blog post for Oskari.org
