@@ -13,7 +13,7 @@ tags:
 
 **Vuoden 2027 ajan Oskari-verkostoon tulee sääntömuutos: organisaatiot voivat päästä Oskarin ohjausryhmään (JDF eli Joint-development forum) ilman jäsenmaksua tekemällä muutaman talkootyön Oskarin hyväksi.**
 
-Muutoksen tavoitteena on kannustaa ohjausryhmään mukaan laajemmin Oskaria käyttäviä tai Oskarista kiinnostuneita tahoja sekä pienempiä organisaatioita. Näitä voivat olla esimerkiksi firmat, julkisen puolen organisaatiot, konsultit tai oppilaitokset, joilla on nettiselainkäyttöisiin karttoihin liittyviä tarpeita tai kursseja.
+Muutoksen tavoitteena on kannustaa ohjausryhmään mukaan laajemmin Oskaria käyttäviä tai Oskarista kiinnostuneita tahoja sekä pienempiä organisaatioita. Näitä voivat olla esimerkiksi yritykset, julkisen puolen organisaatiot, konsultit tai oppilaitokset.
 
 Jäseneksi liittymällä organisaatio voi omalta osaltaan olla mukana varmistamassa Oskarin jatkuvuutta ja kehitystä. Ohjausryhmään liittymällä saa mm. teknistä apua Oskarin kanssa, tukea omaan Oskari-kehitystyöhön ja mahdollisuuden tehdä yhteiskehittämistä muiden organisaatioiden kanssa. Ohjausryhmä kokoontuu noin kerran kuukaudessa Teamsissa. Kokouksissa käsitellään Oskari-sovelluksen ja verkoston jäsenten ajankohtaisia asioita ja tulevia muutoksia. 
 
@@ -55,7 +55,7 @@ Voitte myös suoraan jutella hänen kanssaan 30 min kokouksessa, jonka voit vara
 
 In 2027, the JDF rules will change so that **organizations can join the JDF without paying the annual fee. These organizations will be expected to contribute to Oskari through voluntary work.** The possibility to join in by paying the annual fee will remain, too.
 
-The aim of the change is to encourage a broader range of organizations who use are interested in Oskari, as well as smaller organizations, to join the JDF. These may be companies, public-sector organizations, consultants, or educational institutions that offer courses involving web map applications.
+The aim of the change is to encourage a broader range of organizations who use are interested in Oskari, as well as smaller organizations, to join the JDF. These may be companies, public-sector organizations, consultants or educational institutions.
 
 By joining the JDF, an organization can support the continuity and development of the software. JDF members can receive support from NLS FI, guidance on software development, and opportunities for joint development with other organizations. The JDF meets monthly on Teams to discuss the latest news and upcoming changes to the software and the JDF.
 
