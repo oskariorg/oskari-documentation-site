@@ -11,9 +11,7 @@ tags:
 
 (in English below)
 
-Vuoden 2027 ajan Oskari-verkostoon tulee sääntömuutos, joka mahdollistaa organisaatioiden liittymisen mukaan Oskarin ohjausryhmän toimintaan tekemällä talkootöitä.
-
-**Tammikuusta 2027 alkaen organisaatiot voivat päästä Oskarin ohjausryhmään (JDF eli Joint-development forum) ilman jäsenmaksua tekemällä muutaman talkootyön Oskarin hyväksi.**
+**Vuoden 2027 ajan Oskari-verkostoon tulee sääntömuutos: organisaatiot voivat päästä Oskarin ohjausryhmään (JDF eli Joint-development forum) ilman jäsenmaksua tekemällä muutaman talkootyön Oskarin hyväksi.**
 
 Muutoksen tavoitteena on kannustaa ohjausryhmään mukaan laajemmin Oskaria käyttäviä tai Oskarista kiinnostuneita tahoja sekä pienempiä organisaatioita. Näitä voivat olla esimerkiksi firmat, julkisen puolen organisaatiot, konsultit tai oppilaitokset, joilla on nettiselainkäyttöisiin karttoihin liittyviä tarpeita tai kursseja.
 
