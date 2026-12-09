@@ -17,8 +17,6 @@ Muutoksen tavoitteena on kannustaa ohjausryhmään mukaan laajemmin Oskaria käy
 
 Jäseneksi liittymällä organisaatio voi omalta osaltaan olla mukana varmistamassa Oskarin jatkuvuutta ja kehitystä. Ohjausryhmään liittymällä saa mm. teknistä apua Oskarin kanssa, tukea omaan Oskari-kehitystyöhön ja mahdollisuuden tehdä yhteiskehittämistä muiden organisaatioiden kanssa. Ohjausryhmä kokoontuu noin kerran kuukaudessa Teamsissa. Kokouksissa käsitellään Oskari-sovelluksen ja verkoston jäsenten ajankohtaisia asioita ja tulevia muutoksia. 
 
-Aiemmin ohjausryhmän jäsenyys on ollut maksullista kaikille paitsi yhteisöjäsenille, joita valittiin 1-2 vuosittaisessa Oskarin verkostopäivässä. Vuonna 2027 yhteisöjäseniä ovat talkootöillä ohjausryhmän osallistumismaksun kattavat organisaatiot.
-
 ## Jäseneksi liittyminen
 
 Tulevat jäsenet voivat valita Oskari-verkostoa tai Oskaria hyödyttäviä talkootöitä. Alla on listattu erilaisia vaihtoehtoja, joista voi valita kolme tai keksiä oman. Työn voi tehdä joko itse tai yhdessä muiden organisaatioiden kanssa:
@@ -46,7 +44,7 @@ Kertokaa viestissä seuraavat asiat:
 2) Käytättekö Oskaria tai harkitsetteko sen käyttöä tulevaisuudessa?
 3) Organisaationne nimi
 4) Yhteyshenkilöt, jotka kutsutaan kokouksiin (yleensä Oskarista kiinnostunut tai Oskari-instanssin pääkäyttäjä)
-5) Alustava suunnitelma, mitä talkoita voisitte tehdä (ei sitova)
+5) Alustava suunnitelma, mitä talkoita voisitte tehdä
 
 Lähettäkää hakemus suoraan verkostokoordinaattorillemme Juho Rekilälle osoitteeseen juho@gispo.fi
 Voitte myös suoraan jutella hänen kanssaan 30 min kokouksessa, jonka voit varata [tästä](https://calendar.app.google/CC7xHQLMC2gfj1nS7). 
