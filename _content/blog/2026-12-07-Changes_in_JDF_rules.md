@@ -7,7 +7,7 @@ tags:
   - JDF, news
 ---
 
-## Liity talkootöillä Oskarin ohjausrsyhmään (JDF)
+## Liity talkootöillä Oskarin ohjausryhmään (JDF)
 
 (in English below)
 
