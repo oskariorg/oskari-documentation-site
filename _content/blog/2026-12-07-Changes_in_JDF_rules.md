@@ -55,7 +55,7 @@ In 2027, the JDF rules will change so that **organizations can join the JDF with
 
 The aim of the change is to encourage a broader range of organizations who use or are interested in Oskari, as well as smaller organizations, to join the JDF. These may be companies, public-sector organizations, consultants or educational institutions.
 
-By joining the JDF, an organization can support the continuity and development of the software. JDF members can receive support, guidance on software development, and opportunities for joint development with other organizations. The JDF meets monthly on Teams to discuss the latest news and upcoming changes to the software and the JDF.
+By joining the JDF, an organization can support the continuity and development of the software. JDF members can receive support, guidance on software development, and opportunities for joint development with other organizations. The JDF meets 6-10 times a year on Teams to discuss the latest news and upcoming changes to the software and the JDF.
 
 ## Applying to the JDF
 
@@ -77,7 +77,7 @@ c) Work on the software core
 
 ## Send your application
 
-If your organization would like to join the Joint Development Group, please send us an informal application by email. The JDF reviews and approves applications at its meetings, which take place 6-10 times a year. After submitting the application, we'll inform you when it will be processed.
+If your organization would like to join the Joint Development Group, please send us an informal application by email. The JDF reviews and approves applications at its meetings. After submitting the application, we'll inform you when it will be processed.
 
 Please include the following information in your message:
 1) Why are you interested in the JDF?
