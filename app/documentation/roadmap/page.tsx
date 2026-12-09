@@ -66,7 +66,7 @@ export default function OskariRoadmapPage() {
         
         <h3>Metadata search and display improvements (Starting Q1 2027)</h3>
         <Text>
-            The functionality for searching and displaying metadata records (fetched from a CSW) will be under review and refactoring starting from Q3 2026.
+            The functionality for searching and displaying metadata records (fetched from a CSW) will be under review and refactoring starting from Q1 2027.
         </Text>
         
         <h3>Library updates (ongoing Q1-Q4)</h3>
@@ -97,12 +97,11 @@ export default function OskariRoadmapPage() {
 
         <h2 id="process">The Oskari Roadmap process</h2>
         <Text>
-        Oskari software is developed different parties: the National Land Survey of Finland, which is coordinating the Oskari project, organizations that use and develop Oskari and individual Oskari community members. 
+        Oskari is developed by different parties: the National Land Survey of Finland, which is coordinating the Oskari project, organizations that use and develop Oskari and individual Oskari community members.
         The development is based on jointly created vision described in the Roadmap and the individual needs of Oskari developing organizations.
         The source code provided by the community members or other developers will be integrated into the core Oskari software if deemed suitable. 
         The development projects should document the created source code with good codes of conduct, so that the reuse of the code is fluent.    
         The technical team of NLS FI checks the documentation before a commit can take place.
-        
         </Text>
 
         <h2 id="release_schedule">Release schedule</h2>
