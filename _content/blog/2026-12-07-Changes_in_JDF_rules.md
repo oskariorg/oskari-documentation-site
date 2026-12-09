@@ -1,13 +1,13 @@
 ---
-title: 'Changes in JDF rules for 2027'
-excerpt: "Would you like to join the Joint Development Group?"
+title: 'Join the JDF in 2027 by contributing to Oskari'
+excerpt: "Contribute your time to the Oskari community and become a member of JDF!"
 date: 2026-12-07 9:00:00 +0200
 image: /resources/2026/JDF_change.png
 tags:
   - JDF, news
 ---
 
-## Muutoksia Oskarin ohjausryhmän (JDF) jäsenyyteen
+## Liity talkootöillä Oskarin ohjausrsyhmään (JDF)
 
 (in English below)
 
