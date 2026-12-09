@@ -15,7 +15,7 @@ tags:
 
 Muutoksen tavoitteena on kannustaa ohjausryhmään mukaan laajemmin Oskaria käyttäviä tai Oskarista kiinnostuneita tahoja sekä pienempiä organisaatioita. Näitä voivat olla esimerkiksi firmat, julkisen puolen organisaatiot, konsultit tai oppilaitokset, joilla on nettiselainkäyttöisiin karttoihin liittyviä tarpeita tai kursseja.
 
-Jäseneksi liittymällä organisaatio voi omalta osaltaan olla mukana varmistamassa Oskarin jatkuvuutta ja kehitystä. Ohjausryhmään liittymällä saa mm. MML:ltä teknistä apua Oskarin kanssa, tukea omaan Oskari-kehitystyöhön ja mahdollisuuden tehdä yhteiskehittämistä muiden organisaatioiden kanssa. Ohjausryhmä kokoontuu noin kerran kuukaudessa Teamsissa. Kokouksissa käsitellään Oskari-sovelluksen ja verkoston jäsenten ajankohtaisia asioita ja tulevia muutoksia. 
+Jäseneksi liittymällä organisaatio voi omalta osaltaan olla mukana varmistamassa Oskarin jatkuvuutta ja kehitystä. Ohjausryhmään liittymällä saa mm. teknistä apua Oskarin kanssa, tukea omaan Oskari-kehitystyöhön ja mahdollisuuden tehdä yhteiskehittämistä muiden organisaatioiden kanssa. Ohjausryhmä kokoontuu noin kerran kuukaudessa Teamsissa. Kokouksissa käsitellään Oskari-sovelluksen ja verkoston jäsenten ajankohtaisia asioita ja tulevia muutoksia. 
 
 Aiemmin ohjausryhmän jäsenyys on ollut maksullista kaikille paitsi yhteisöjäsenille, joita valittiin 1-2 vuosittaisessa Oskarin verkostopäivässä. Vuonna 2027 yhteisöjäseniä ovat talkootöillä ohjausryhmän osallistumismaksun kattavat organisaatiot.
 
