@@ -47,7 +47,7 @@ Kertokaa viestissä seuraavat asiat:
 5) Alustava suunnitelma, mitä talkoita voisitte tehdä
 
 Lähettäkää hakemus suoraan verkostokoordinaattorillemme Juho Rekilälle osoitteeseen juho@gispo.fi
-Voitte myös suoraan jutella hänen kanssaan 30 min kokouksessa, jonka voit varata [tästä](https://calendar.app.google/CC7xHQLMC2gfj1nS7). 
+Voitte myös suoraan jutella hänen kanssaan noin 30 min kokouksessa, jonka voit varata [tästä](https://calendar.app.google/CC7xHQLMC2gfj1nS7). 
 
 ## In English
 
