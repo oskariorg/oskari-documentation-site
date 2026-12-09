@@ -22,7 +22,7 @@ Jäseneksi liittymällä organisaatio voi omalta osaltaan olla mukana varmistama
 Tulevat jäsenet voivat valita Oskari-verkostoa tai Oskaria hyödyttäviä talkootöitä. Alla on listattu erilaisia vaihtoehtoja, joista voi valita kolme tai keksiä oman. Työn voi tehdä joko itse tai yhdessä muiden organisaatioiden kanssa:
 
 a) Työt Oskarin näkyvyyden lisäämiseksi
-* Yksi blogiteksti Oskari.orgiin
+* Blogiteksti Oskari.orgiin
 * Oskari-aiheinen sometus organisaation kanaviin
 * Esitys Oskarin ohjausryhmän kokoukseen tai muuhun tapahtumaan
 * Uusien sisältöjen ideointi/tuotanto Oskari.orgiin
@@ -59,9 +59,7 @@ By joining the JDF, an organization can support the continuity and development o
 
 ## Applying to the JDF
 
-You can choose to do voluntarily work that benefits either Oskari or the Oskari community. The voluntarily work can consist of some of the following:
-
-You can choose to do voluntary work that benefits either the software or its community. This work could include:
+You can choose to do voluntarily work that benefits either Oskari or the Oskari community. The voluntarily work can consist of three of the following:
 
 a) Work to increase the software’s visibility
 * Writing a blog post for Oskari.org
