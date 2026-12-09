@@ -53,7 +53,7 @@ Voitte myös suoraan jutella hänen kanssaan noin 30 min kokouksessa, jonka voit
 
 In 2027, the JDF rules will change so that **organizations can join the JDF without paying the annual fee. These organizations will be expected to contribute to Oskari through voluntary work.** The possibility to join in by paying the annual fee will remain, too.
 
-The aim of the change is to encourage a broader range of organizations who use are interested in Oskari, as well as smaller organizations, to join the JDF. These may be companies, public-sector organizations, consultants or educational institutions.
+The aim of the change is to encourage a broader range of organizations who use or are interested in Oskari, as well as smaller organizations, to join the JDF. These may be companies, public-sector organizations, consultants or educational institutions.
 
 By joining the JDF, an organization can support the continuity and development of the software. JDF members can receive support from NLS FI, guidance on software development, and opportunities for joint development with other organizations. The JDF meets monthly on Teams to discuss the latest news and upcoming changes to the software and the JDF.
 
@@ -83,7 +83,7 @@ Please include the following information in your message:
 1) Why are you interested in the JDF?
 2) Do you currently use the software, or are you considering using it in the future?
 3) What is the name of your organization?
-4)  Who should be invited to the meetings as the contact person(s)? (Typically, this is someone interested in the software or the administrator of your instance.)
+4) Who should be invited to the meetings as the contact person(s)? (Typically, this is someone interested in the software or the administrator of your instance.)
 5) What contributions might your organization be able to make? (This preliminary plan is non-binding.)
 
 Please send your application directly to our communications coordinator Juho Rekilä at juho@gispo.fi
