@@ -81,10 +81,10 @@ If your organization would like to join the Joint Development Group, please send
 
 Please include the following information in your message:
 1) Why are you interested in the JDF?
-2) Do you currently use the software, or are you considering using it in the future?
+2) Do you currently use Oskari, or are you considering using it in the future?
 3) What is the name of your organization?
 4) Who should be invited to the meetings as the contact person(s)? (Typically, this is someone interested in the software or the administrator of your instance.)
-5) What contributions might your organization be able to make? (This preliminary plan is non-binding.)
+5) A preliminary plan on contributions that your organization will make
 
 Please send your application directly to our communications coordinator Juho Rekilä at juho@gispo.fi
 You can also book a 30-minute meeting with him [here](https://calendar.app.google/CC7xHQLMC2gfj1nS7). 
