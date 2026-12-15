@@ -2,7 +2,7 @@
 title: 'AI tools and contributing to Oskari'
 excerpt: "We welcome all pull requests and you are welcome to use AI tools to help you to contribute."
 date: 2026-12-15 13:00:00 +0200
-image: /resources/2026/AI_tools.jpg
+image: /resources/2026/ai_tools.jpg
 tags:
   - developing, news
 ---
