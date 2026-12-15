@@ -42,7 +42,7 @@ Under the agreement:
 * you keep the right to use your own code for any other purpose,
 * you confirm the contribution is your original work and that you have the right to grant the license,
 * you provide it "as is", and you do not have to support it unless you choose to,
-* *f any of the code is not original, you must say so clearly and give details of any third-party rights.
+* if any of the code is not original, you must say so clearly and give details of any third-party rights.
 
 AI tools do not change this. Code that an AI tool reproduces from copyrighted material is still under that copyright. So, as far as you can, double-check the code AI generates: if it is reproduction of someone else’s code, it is not your original work, and the CLA requires you to say so.
 
