@@ -25,10 +25,13 @@ Ideally, a PR solves a specific problem that has already been discussed in an is
 
 Whoever opens the pull request is its author, and that person is responsible for every change in it, whatever tools were used along the way. Before you ask anyone to review your work, please read and understand what you are about to submit.
 
+### Just mention it in the description
+
 We’d like you to write your PR description yourself. Translation and copy-editing tools are fine, but pasting LLM output as your design rationale is not.
 
 Still, you are free to use AI for your PRs; just let us know. If AI has assisted you, say so in the commit message (“Assisted-by:Copilot, for example) or in the PR description. It is a useful context for the reviewer. We are not trying to track which parts of the codebase were generated, and disclosing AI use is not a dealbreaker for your PR.
-Licensing and the contributor agreement.
+
+### Licensing and the contributor agreement
 
 When you submit a pull request, you agree that your contribution is licensed under the same license as the repository, and you confirm that you have the right to submit it.
 
